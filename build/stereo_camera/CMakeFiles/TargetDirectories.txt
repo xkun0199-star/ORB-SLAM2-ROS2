@@ -1,0 +1,11 @@
+/home/user/usb_ws/build/stereo_camera/CMakeFiles/uninstall.dir
+/home/user/usb_ws/build/stereo_camera/CMakeFiles/stereo_camera_uninstall.dir
+/home/user/usb_ws/build/stereo_camera/CMakeFiles/stereo_camera_node.dir
+/home/user/usb_ws/build/stereo_camera/CMakeFiles/stereo_cam_node.dir
+/home/user/usb_ws/build/stereo_camera/CMakeFiles/test.dir
+/home/user/usb_ws/build/stereo_camera/CMakeFiles/edit_cache.dir
+/home/user/usb_ws/build/stereo_camera/CMakeFiles/rebuild_cache.dir
+/home/user/usb_ws/build/stereo_camera/CMakeFiles/list_install_components.dir
+/home/user/usb_ws/build/stereo_camera/CMakeFiles/install.dir
+/home/user/usb_ws/build/stereo_camera/CMakeFiles/install/local.dir
+/home/user/usb_ws/build/stereo_camera/CMakeFiles/install/strip.dir

@@ -1,0 +1,50 @@
+[0.007s] Invoking command in '/home/user/usb_ws/build/orbslam3': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/user/usb_ws/build/orbslam3 -- -j16 -l16
+[0.104s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.163s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.167s] -- Found rclcpp: 28.1.18 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.182s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.187s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.194s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.202s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.250s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.251s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.292s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.324s] -- Found sensor_msgs: 5.3.7 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[0.351s] -- Found cv_bridge: 4.1.0 (/opt/ros/jazzy/share/cv_bridge/cmake)
+[0.356s] -- Found message_filters: 4.11.12 (/opt/ros/jazzy/share/message_filters/cmake)
+[0.363s] -- Found OpenCV: /usr (found version "4.6.0") 
+[0.434s] -- Configuring done (0.4s)
+[0.466s] -- Generating done (0.0s)
+[0.471s] -- Build files have been written to: /home/user/usb_ws/build/orbslam3
+[0.511s] [ 33%] [32m[1mLinking CXX executable stereo[0m
+[0.511s] [ 33%] [32m[1mLinking CXX executable mono[0m
+[0.511s] [ 33%] [32m[1mLinking CXX executable stereo-inertial[0m
+[0.511s] [ 33%] [32m[1mLinking CXX executable rgbd[0m
+[1.190s] [ 50%] Built target mono
+[1.203s] [ 83%] Built target stereo
+[1.203s] [ 83%] Built target rgbd
+[1.226s] [100%] Built target stereo-inertial
+[1.233s] Invoked command in '/home/user/usb_ws/build/orbslam3' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/user/usb_ws/build/orbslam3 -- -j16 -l16
+[1.239s] Invoking command in '/home/user/usb_ws/build/orbslam3': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/user/usb_ws/build/orbslam3
+[1.243s] -- Install configuration: ""
+[1.243s] -- Execute custom install script
+[1.244s] -- Symlinking: /home/user/usb_ws/install/orbslam3/lib/orbslam3/mono
+[1.249s] -- Symlinking: /home/user/usb_ws/install/orbslam3/lib/orbslam3/rgbd
+[1.253s] -- Symlinking: /home/user/usb_ws/install/orbslam3/lib/orbslam3/stereo
+[1.257s] -- Symlinking: /home/user/usb_ws/install/orbslam3/lib/orbslam3/stereo-inertial
+[1.261s] -- Symlinking: /home/user/usb_ws/install/orbslam3/share/ament_index/resource_index/package_run_dependencies/orbslam3
+[1.266s] -- Symlinking: /home/user/usb_ws/install/orbslam3/share/ament_index/resource_index/parent_prefix_path/orbslam3
+[1.270s] -- Symlinking: /home/user/usb_ws/install/orbslam3/share/orbslam3/environment/ament_prefix_path.sh
+[1.275s] -- Symlinking: /home/user/usb_ws/install/orbslam3/share/orbslam3/environment/ament_prefix_path.dsv
+[1.279s] -- Symlinking: /home/user/usb_ws/install/orbslam3/share/orbslam3/environment/path.sh
+[1.283s] -- Symlinking: /home/user/usb_ws/install/orbslam3/share/orbslam3/environment/path.dsv
+[1.287s] -- Symlinking: /home/user/usb_ws/install/orbslam3/share/orbslam3/local_setup.bash
+[1.293s] -- Symlinking: /home/user/usb_ws/install/orbslam3/share/orbslam3/local_setup.sh
+[1.299s] -- Symlinking: /home/user/usb_ws/install/orbslam3/share/orbslam3/local_setup.zsh
+[1.305s] -- Symlinking: /home/user/usb_ws/install/orbslam3/share/orbslam3/local_setup.dsv
+[1.312s] -- Symlinking: /home/user/usb_ws/install/orbslam3/share/orbslam3/package.dsv
+[1.318s] -- Symlinking: /home/user/usb_ws/install/orbslam3/share/ament_index/resource_index/packages/orbslam3
+[1.325s] -- Symlinking: /home/user/usb_ws/install/orbslam3/share/orbslam3/cmake/orbslam3Config.cmake
+[1.330s] -- Symlinking: /home/user/usb_ws/install/orbslam3/share/orbslam3/cmake/orbslam3Config-version.cmake
+[1.335s] -- Symlinking: /home/user/usb_ws/install/orbslam3/share/orbslam3/package.xml
+[1.343s] Invoked command in '/home/user/usb_ws/build/orbslam3' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/user/usb_ws/build/orbslam3

@@ -1,0 +1,28 @@
+<launch>
+  <!-- ── 参数声明 ─────────────────────────────────────────── -->
+  <arg name="device"     default="/dev/video4" description="V4L2 设备路径"/>
+  <arg name="width"      default="1280"        description="合并帧宽度"/>
+  <arg name="height"     default="480"         description="图像高度"/>
+  <arg name="fps"        default="30"          description="目标帧率"/>
+  <arg name="n_bufs"     default="4"           description="mmap 缓冲区数量"/>
+  <arg name="show_image" default="true"       description="OpenCV 窗口"/>
+  <arg name="use_rviz"   default="false"       description="启动 RViz2"/>
+
+  <!-- ── 相机节点 ──────────────────────────────────────────── -->
+  <node pkg="stereo_camera" exec="stereo_cam_node"
+        name="stereo_camera" output="screen">
+    <param name="device"     value="$(var device)"/>
+    <param name="width"      value="$(var width)"/>
+    <param name="height"     value="$(var height)"/>
+    <param name="fps"        value="$(var fps)"/>
+    <param name="n_bufs"     value="$(var n_bufs)"/>
+    <param name="show_image" value="$(var show_image)"/>
+    <env name="FASTRTPS_DEFAULT_PROFILES_FILE"
+         value="$(find-pkg-share stereo_camera)/config/fastdds.xml"/>
+  </node>
+
+  <!-- ── RViz2────────────────────────────────── -->
+  <node pkg="rviz2" exec="rviz2" name="rviz2" output="screen"
+        if="$(var use_rviz)"
+        args="-d $(find-pkg-share stereo_camera)/config/stereo_cam.rviz"/>
+</launch>

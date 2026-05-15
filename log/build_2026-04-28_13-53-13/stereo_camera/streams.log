@@ -1,0 +1,30 @@
+[0.007s] Invoking command in '/home/user/usb_ws/build/stereo_camera': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/user/usb_ws/build/stereo_camera -- -j16 -l16
+[0.023s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.155s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.159s] -- Found rclcpp: 28.1.18 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.174s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.179s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.186s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.193s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.243s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.244s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.291s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.341s] -- Found sensor_msgs: 5.3.7 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[0.368s] -- Found cv_bridge: 4.1.0 (/opt/ros/jazzy/share/cv_bridge/cmake)
+[0.373s] -- Found image_transport: 5.1.7 (/opt/ros/jazzy/share/image_transport/cmake)
+[0.450s] -- Configuring done (0.4s)
+[0.471s] -- Generating done (0.0s)
+[0.473s] -- Build files have been written to: /home/user/usb_ws/build/stereo_camera
+[0.496s] [ 25%] [32mBuilding CXX object CMakeFiles/stereo_cam_node.dir/src/stereo_cam_node.cpp.o[0m
+[0.501s] [ 50%] [32mBuilding CXX object CMakeFiles/stereo_camera_node.dir/src/stereo_camera_node.cpp.o[0m
+[0.628s] [01m[K/home/user/usb_ws/src/cam_ws/src/stereo_cam_node.cpp:5:10:[m[K [01;31m[Kfatal error: [m[Kimage_transport/image_transport.hpp: 没有那个文件或目录
+[0.628s]     5 | #include [01;31m[K<image_transport/image_transport.hpp>[m[K
+[0.628s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[0.628s] compilation terminated.
+[0.631s] gmake[2]: *** [CMakeFiles/stereo_cam_node.dir/build.make:76：CMakeFiles/stereo_cam_node.dir/src/stereo_cam_node.cpp.o] 错误 1
+[0.631s] gmake[1]: *** [CMakeFiles/Makefile2:165：CMakeFiles/stereo_cam_node.dir/all] 错误 2
+[0.631s] gmake[1]: *** 正在等待未完成的任务....
+[6.899s] [ 75%] [32m[1mLinking CXX executable stereo_camera_node[0m
+[7.374s] [ 75%] Built target stereo_camera_node
+[7.375s] gmake: *** [Makefile:146：all] 错误 2
+[7.376s] Invoked command in '/home/user/usb_ws/build/stereo_camera' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/user/usb_ws/build/stereo_camera -- -j16 -l16

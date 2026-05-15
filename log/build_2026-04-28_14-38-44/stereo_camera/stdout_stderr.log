@@ -1,0 +1,28 @@
+[ 50%] Built target stereo_camera_node
+[ 75%] [32mBuilding CXX object CMakeFiles/stereo_cam_node.dir/src/stereo_cam_node.cpp.o[0m
+[100%] [32m[1mLinking CXX executable stereo_cam_node[0m
+[100%] Built target stereo_cam_node
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/lib/stereo_camera/stereo_camera_node
+-- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/lib/stereo_camera/stereo_cam_node
+-- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/launch/stereo_cam.launch
+-- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/launch/stereo_camera.launch
+-- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/config/fastdds.xml
+-- Symlinking: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/config/stereo_cam.rviz
+-- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/config/stereo_camera.rviz
+-- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/ament_index/resource_index/package_run_dependencies/stereo_camera
+-- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/ament_index/resource_index/parent_prefix_path/stereo_camera
+-- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/environment/path.sh
+-- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/environment/path.dsv
+-- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/local_setup.bash
+-- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/local_setup.sh
+-- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/local_setup.zsh
+-- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/local_setup.dsv
+-- Symlinking: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/package.dsv
+-- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/ament_index/resource_index/packages/stereo_camera
+-- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/cmake/stereo_cameraConfig.cmake
+-- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/cmake/stereo_cameraConfig-version.cmake
+-- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/package.xml

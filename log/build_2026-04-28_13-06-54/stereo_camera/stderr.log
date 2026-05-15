@@ -1,0 +1,16 @@
+[01m[K/home/user/usb_ws/src/cam_ws/src/stereo_camera_node.cpp:[m[K In constructor ‘[01m[KStereoCameraNode::[01;32m[KStereoCameraNode[m[K()[m[K’:
+[01m[K/home/user/usb_ws/src/cam_ws/src/stereo_camera_node.cpp:46:88:[m[K [01;31m[Kerror: [m[Kcould not convert ‘[01m[Kqos[m[K’ from ‘[01m[Krclcpp::QoS[m[K’ to ‘[01m[Krmw_qos_profile_t[m[K’ {aka ‘[01m[Krmw_qos_profile_s[m[K’}
+   46 | image_transport::create_publisher(this, "camera/left/image_raw",  [01;31m[Kqos[m[K);
+      |                                                                   [01;31m[K^~~[m[K
+      |                                                                   [01;31m[K|[m[K
+      |                                                                   [01;31m[Krclcpp::QoS[m[K
+
+[01m[K/home/user/usb_ws/src/cam_ws/src/stereo_camera_node.cpp:47:88:[m[K [01;31m[Kerror: [m[Kcould not convert ‘[01m[Kqos[m[K’ from ‘[01m[Krclcpp::QoS[m[K’ to ‘[01m[Krmw_qos_profile_t[m[K’ {aka ‘[01m[Krmw_qos_profile_s[m[K’}
+   47 | image_transport::create_publisher(this, "camera/right/image_raw", [01;31m[Kqos[m[K);
+      |                                                                   [01;31m[K^~~[m[K
+      |                                                                   [01;31m[K|[m[K
+      |                                                                   [01;31m[Krclcpp::QoS[m[K
+
+gmake[2]: *** [CMakeFiles/stereo_camera_node.dir/build.make:76：CMakeFiles/stereo_camera_node.dir/src/stereo_camera_node.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/stereo_camera_node.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

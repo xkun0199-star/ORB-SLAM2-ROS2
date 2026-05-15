@@ -1,0 +1,68 @@
+[ 25%] [32mBuilding CXX object CMakeFiles/stereo_cam_node.dir/src/stereo_cam_node.cpp.o[0m
+[ 75%] Built target stereo_camera_node
+[01m[K/home/user/usb_ws/src/cam_ws/src/stereo_cam_node.cpp:197:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kimage_transport[m[K’ has not been declared
+  197 |         [01;31m[Kimage_transport[m[K::Publisher& pub,
+      |         [01;31m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/usb_ws/src/cam_ws/src/stereo_cam_node.cpp:197:35:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K,[m[K’ or ‘[01m[K...[m[K’ before ‘[01m[K&[m[K’ token
+  197 |         image_transport::Publisher[01;31m[K&[m[K pub,
+      |                                   [01;31m[K^[m[K
+[01m[K/home/user/usb_ws/src/cam_ws/src/stereo_cam_node.cpp:[m[K In constructor ‘[01m[KStereoCameraNode::[01;32m[KStereoCameraNode[m[K()[m[K’:
+[01m[K/home/user/usb_ws/src/cam_ws/src/stereo_cam_node.cpp:41:38:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KStereoCameraNode::create_publisher(StereoCameraNode*, const char [22])[m[K’
+   41 |         pub_left_  = [01;31m[Kcreate_publisher(this, "camera/left/image_raw")[m[K;
+      |                      [01;31m[K~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:172[m[K,
+                 from [01m[K/home/user/usb_ws/src/cam_ws/src/stereo_cam_node.cpp:1[m[K:
+[01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:197:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MessageT, class AllocatorT, class PublisherT> std::shared_ptr<PublisherT> rclcpp::Node::[01;32m[Kcreate_publisher[m[K(const std::string&, const rclcpp::QoS&, const rclcpp::PublisherOptionsWithAllocator<AllocatorT>&)[m[K’
+  197 |   [01;36m[Kcreate_publisher[m[K(
+      |   [01;36m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:197:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/user/usb_ws/src/cam_ws/src/stereo_cam_node.cpp:41:38:[m[K [01;36m[Knote: [m[K  couldn’t deduce template parameter ‘[01m[KMessageT[m[K’
+   41 |         pub_left_  = [01;36m[Kcreate_publisher(this, "camera/left/image_raw")[m[K;
+      |                      [01;36m[K~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/usb_ws/src/cam_ws/src/stereo_cam_node.cpp:42:38:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KStereoCameraNode::create_publisher(StereoCameraNode*, const char [23])[m[K’
+   42 |         pub_right_ = [01;31m[Kcreate_publisher(this, "camera/right/image_raw")[m[K;
+      |                      [01;31m[K~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:197:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MessageT, class AllocatorT, class PublisherT> std::shared_ptr<PublisherT> rclcpp::Node::[01;32m[Kcreate_publisher[m[K(const std::string&, const rclcpp::QoS&, const rclcpp::PublisherOptionsWithAllocator<AllocatorT>&)[m[K’
+  197 |   [01;36m[Kcreate_publisher[m[K(
+      |   [01;36m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:197:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/user/usb_ws/src/cam_ws/src/stereo_cam_node.cpp:42:38:[m[K [01;36m[Knote: [m[K  couldn’t deduce template parameter ‘[01m[KMessageT[m[K’
+   42 |         pub_right_ = [01;36m[Kcreate_publisher(this, "camera/right/image_raw")[m[K;
+      |                      [01;36m[K~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/usb_ws/src/cam_ws/src/stereo_cam_node.cpp:[m[K In member function ‘[01m[Kvoid StereoCameraNode::[01;32m[Kcapture_loop[m[K()[m[K’:
+[01m[K/home/user/usb_ws/src/cam_ws/src/stereo_cam_node.cpp:174:20:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KStereoCameraNode::publish(rclcpp::Publisher<sensor_msgs::msg::Image_<std::allocator<void> > >::SharedPtr&, cv::Mat&, builtin_interfaces::msg::Time&, const char [12])[m[K’
+  174 |             [01;31m[Kpublish(pub_left_,  left,  stamp, "camera_left")[m[K;
+      |             [01;31m[K~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/usb_ws/src/cam_ws/src/stereo_cam_node.cpp:196:10:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kvoid StereoCameraNode::[01;32m[Kpublish[m[K(int)[m[K’
+  196 |     void [01;36m[Kpublish[m[K(
+      |          [01;36m[K^~~~~~~[m[K
+[01m[K/home/user/usb_ws/src/cam_ws/src/stereo_cam_node.cpp:196:10:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 4 provided
+[01m[K/home/user/usb_ws/src/cam_ws/src/stereo_cam_node.cpp:175:20:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KStereoCameraNode::publish(rclcpp::Publisher<sensor_msgs::msg::Image_<std::allocator<void> > >::SharedPtr&, cv::Mat&, builtin_interfaces::msg::Time&, const char [13])[m[K’
+  175 |             [01;31m[Kpublish(pub_right_, right, stamp, "camera_right")[m[K;
+      |             [01;31m[K~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/usb_ws/src/cam_ws/src/stereo_cam_node.cpp:196:10:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kvoid StereoCameraNode::[01;32m[Kpublish[m[K(int)[m[K’
+  196 |     void [01;36m[Kpublish[m[K(
+      |          [01;36m[K^~~~~~~[m[K
+[01m[K/home/user/usb_ws/src/cam_ws/src/stereo_cam_node.cpp:196:10:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 4 provided
+[01m[K/home/user/usb_ws/src/cam_ws/src/stereo_cam_node.cpp:[m[K In member function ‘[01m[Kvoid StereoCameraNode::[01;32m[Kpublish[m[K(int)[m[K’:
+[01m[K/home/user/usb_ws/src/cam_ws/src/stereo_cam_node.cpp:203:24:[m[K [01;31m[Kerror: [m[K‘[01m[Kstamp[m[K’ was not declared in this scope; did you mean ‘[01m[Kstrcmp[m[K’?
+  203 |         hdr.stamp    = [01;31m[Kstamp[m[K;
+      |                        [01;31m[K^~~~~[m[K
+      |                        [32m[Kstrcmp[m[K
+[01m[K/home/user/usb_ws/src/cam_ws/src/stereo_cam_node.cpp:204:24:[m[K [01;31m[Kerror: [m[K‘[01m[Kframe_id[m[K’ was not declared in this scope
+  204 |         hdr.frame_id = [01;31m[Kframe_id[m[K;
+      |                        [01;31m[K^~~~~~~~[m[K
+[01m[K/home/user/usb_ws/src/cam_ws/src/stereo_cam_node.cpp:206:80:[m[K [01;31m[Kerror: [m[K‘[01m[Kimg[m[K’ was not declared in this scope
+  206 |         auto msg = cv_bridge::CvImage(hdr, sensor_msgs::image_encodings::BGR8, [01;31m[Kimg[m[K)
+      |                                                                                [01;31m[K^~~[m[K
+[01m[K/home/user/usb_ws/src/cam_ws/src/stereo_cam_node.cpp:208:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kpub[m[K’ was not declared in this scope
+  208 |         [01;31m[Kpub[m[K.publish(*msg);
+      |         [01;31m[K^~~[m[K
+[01m[K/home/user/usb_ws/src/cam_ws/src/stereo_cam_node.cpp:197:26:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KPublisher[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  197 |         [01;35m[Kimage_transport::Publisher[m[K& pub,
+      |         [01;35m[K~~~~~~~~~~~~~~~~~^~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/stereo_cam_node.dir/build.make:76：CMakeFiles/stereo_cam_node.dir/src/stereo_cam_node.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:165：CMakeFiles/stereo_cam_node.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

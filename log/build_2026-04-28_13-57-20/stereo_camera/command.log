@@ -1,0 +1,2 @@
+Invoking command in '/home/user/usb_ws/build/stereo_camera': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/user/usb_ws/build/stereo_camera -- -j16 -l16
+Invoked command in '/home/user/usb_ws/build/stereo_camera' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/user/usb_ws/build/stereo_camera -- -j16 -l16

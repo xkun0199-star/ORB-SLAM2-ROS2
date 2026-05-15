@@ -1,0 +1,13 @@
+/home/user/usb_ws/build/orbslam3/CMakeFiles/uninstall.dir
+/home/user/usb_ws/build/orbslam3/CMakeFiles/orbslam3_uninstall.dir
+/home/user/usb_ws/build/orbslam3/CMakeFiles/mono.dir
+/home/user/usb_ws/build/orbslam3/CMakeFiles/rgbd.dir
+/home/user/usb_ws/build/orbslam3/CMakeFiles/stereo.dir
+/home/user/usb_ws/build/orbslam3/CMakeFiles/stereo-inertial.dir
+/home/user/usb_ws/build/orbslam3/CMakeFiles/test.dir
+/home/user/usb_ws/build/orbslam3/CMakeFiles/edit_cache.dir
+/home/user/usb_ws/build/orbslam3/CMakeFiles/rebuild_cache.dir
+/home/user/usb_ws/build/orbslam3/CMakeFiles/list_install_components.dir
+/home/user/usb_ws/build/orbslam3/CMakeFiles/install.dir
+/home/user/usb_ws/build/orbslam3/CMakeFiles/install/local.dir
+/home/user/usb_ws/build/orbslam3/CMakeFiles/install/strip.dir

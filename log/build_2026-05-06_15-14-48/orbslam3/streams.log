@@ -1,0 +1,122 @@
+[0.027s] Invoking command in '/home/user/usb_ws/build/orbslam3': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/user/usb_ws/src/orbslam3_ros2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/user/usb_ws/install/orbslam3
+[0.068s] -- The C compiler identification is GNU 13.3.0
+[0.109s] -- The CXX compiler identification is GNU 13.3.0
+[0.121s] -- Detecting C compiler ABI info
+[0.170s] -- Detecting C compiler ABI info - done
+[0.176s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.176s] -- Detecting C compile features
+[0.176s] -- Detecting C compile features - done
+[0.182s] -- Detecting CXX compiler ABI info
+[0.238s] -- Detecting CXX compiler ABI info - done
+[0.244s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.244s] -- Detecting CXX compile features
+[0.244s] -- Detecting CXX compile features - done
+[0.328s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.331s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.390s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.409s] -- Found rclcpp: 28.1.18 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.435s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.443s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.453s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.464s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.529s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.530s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.587s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[0.601s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[0.616s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.673s] -- Found sensor_msgs: 5.3.7 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[0.706s] -- Found cv_bridge: 4.1.0 (/opt/ros/jazzy/share/cv_bridge/cmake)
+[0.713s] -- Found message_filters: 4.11.12 (/opt/ros/jazzy/share/message_filters/cmake)
+[0.723s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.773s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.775s] -- Found Threads: TRUE  
+[0.785s] -- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so  found components: OpenGL 
+[0.790s] -- Found ORB_SLAM3: /home/user/usb_ws/src/ORB-SLAM3-STEREO-FIXED/lib/libORB_SLAM3.so  
+[0.863s] -- Configuring done (0.8s)
+[0.889s] -- Generating done (0.0s)
+[0.893s] -- Build files have been written to: /home/user/usb_ws/build/orbslam3
+[0.900s] Invoked command in '/home/user/usb_ws/build/orbslam3' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/user/usb_ws/src/orbslam3_ros2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/user/usb_ws/install/orbslam3
+[0.901s] Invoking command in '/home/user/usb_ws/build/orbslam3': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/user/usb_ws/build/orbslam3 -- -j16 -l16
+[0.932s] [ 41%] [32mBuilding CXX object CMakeFiles/mono.dir/src/monocular/monocular-slam-node.cpp.o[0m
+[0.932s] [ 41%] [32mBuilding CXX object CMakeFiles/rgbd.dir/src/rgbd/rgbd.cpp.o[0m
+[0.932s] [ 41%] [32mBuilding CXX object CMakeFiles/mono.dir/src/monocular/mono.cpp.o[0m
+[0.932s] [ 41%] [32mBuilding CXX object CMakeFiles/stereo.dir/src/stereo/stereo-slam-node.cpp.o[0m
+[0.932s] [ 41%] [32mBuilding CXX object CMakeFiles/stereo.dir/src/stereo/stereo.cpp.o[0m
+[0.932s] [ 50%] [32mBuilding CXX object CMakeFiles/stereo-inertial.dir/src/stereo-inertial/stereo-inertial-node.cpp.o[0m
+[0.936s] [ 58%] [32mBuilding CXX object CMakeFiles/rgbd.dir/src/rgbd/rgbd-slam-node.cpp.o[0m
+[0.936s] [ 66%] [32mBuilding CXX object CMakeFiles/stereo-inertial.dir/src/stereo-inertial/stereo-inertial.cpp.o[0m
+[1.079s] In file included from [01m[K/home/user/usb_ws/src/orbslam3_ros2/src/monocular/mono.cpp:7[m[K:
+[1.079s] [01m[K/home/user/usb_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:7:10:[m[K [01;31m[Kfatal error: [m[Kcv_bridge/cv_bridge.h: 没有那个文件或目录
+[1.079s]     7 | #include [01;31m[K<cv_bridge/cv_bridge.h>[m[K
+[1.079s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.079s] In file included from [01m[K/home/user/usb_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1[m[K:
+[1.079s] [01m[K/home/user/usb_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:7:10:[m[K [01;31m[Kfatal error: [m[Kcv_bridge/cv_bridge.h: 没有那个文件或目录
+[1.079s]     7 | #include [01;31m[K<cv_bridge/cv_bridge.h>[m[K
+[1.079s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.079s] compilation terminated.
+[1.079s] compilation terminated.
+[1.080s] gmake[2]: *** [CMakeFiles/mono.dir/build.make:90：CMakeFiles/mono.dir/src/monocular/monocular-slam-node.cpp.o] 错误 1
+[1.080s] gmake[2]: *** 正在等待未完成的任务....
+[1.080s] In file included from [01m[K/home/user/usb_ws/src/orbslam3_ros2/src/rgbd/rgbd-slam-node.cpp:1[m[K:
+[1.080s] [01m[K/home/user/usb_ws/src/orbslam3_ros2/src/rgbd/rgbd-slam-node.hpp:16:10:[m[K [01;31m[Kfatal error: [m[Kcv_bridge/cv_bridge.h: 没有那个文件或目录
+[1.080s]    16 | #include [01;31m[K<cv_bridge/cv_bridge.h>[m[K
+[1.080s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.080s] In file included from [01m[K/home/user/usb_ws/src/orbslam3_ros2/src/stereo/stereo.cpp:7[m[K:
+[1.081s] [01m[K/home/user/usb_ws/src/orbslam3_ros2/src/stereo/stereo-slam-node.hpp:11:10:[m[K [01;31m[Kfatal error: [m[Kcv_bridge/cv_bridge.h: 没有那个文件或目录
+[1.081s]    11 | #include [01;31m[K<cv_bridge/cv_bridge.h>[m[K
+[1.081s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.081s] compilation terminated.
+[1.081s] compilation terminated.
+[1.081s] In file included from [01m[K/home/user/usb_ws/src/orbslam3_ros2/src/stereo/stereo-slam-node.cpp:1[m[K:
+[1.081s] [01m[K/home/user/usb_ws/src/orbslam3_ros2/src/stereo/stereo-slam-node.hpp:11:10:[m[K [01;31m[Kfatal error: [m[Kcv_bridge/cv_bridge.h: 没有那个文件或目录
+[1.081s]    11 | #include [01;31m[K<cv_bridge/cv_bridge.h>[m[K
+[1.081s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.081s] compilation terminated.
+[1.081s] gmake[2]: *** [CMakeFiles/mono.dir/build.make:76：CMakeFiles/mono.dir/src/monocular/mono.cpp.o] 错误 1
+[1.081s] In file included from [01m[K/home/user/usb_ws/src/orbslam3_ros2/src/rgbd/rgbd.cpp:7[m[K:
+[1.081s] [01m[K/home/user/usb_ws/src/orbslam3_ros2/src/rgbd/rgbd-slam-node.hpp:16:10:[m[K [01;31m[Kfatal error: [m[Kcv_bridge/cv_bridge.h: 没有那个文件或目录
+[1.081s]    16 | #include [01;31m[K<cv_bridge/cv_bridge.h>[m[K
+[1.081s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.081s] compilation terminated.
+[1.081s] gmake[1]: *** [CMakeFiles/Makefile2:143：CMakeFiles/mono.dir/all] 错误 2
+[1.081s] gmake[1]: *** 正在等待未完成的任务....
+[1.083s] gmake[2]: *** [CMakeFiles/stereo.dir/build.make:76：CMakeFiles/stereo.dir/src/stereo/stereo.cpp.o] 错误 1
+[1.083s] gmake[2]: *** 正在等待未完成的任务....
+[1.083s] gmake[2]: *** [CMakeFiles/rgbd.dir/build.make:90：CMakeFiles/rgbd.dir/src/rgbd/rgbd-slam-node.cpp.o] 错误 1
+[1.083s] gmake[2]: *** 正在等待未完成的任务....
+[1.084s] gmake[2]: *** [CMakeFiles/stereo.dir/build.make:90：CMakeFiles/stereo.dir/src/stereo/stereo-slam-node.cpp.o] 错误 1
+[1.084s] gmake[1]: *** [CMakeFiles/Makefile2:195：CMakeFiles/stereo.dir/all] 错误 2
+[1.084s] gmake[2]: *** [CMakeFiles/rgbd.dir/build.make:76：CMakeFiles/rgbd.dir/src/rgbd/rgbd.cpp.o] 错误 1
+[1.084s] gmake[1]: *** [CMakeFiles/Makefile2:169：CMakeFiles/rgbd.dir/all] 错误 2
+[1.289s] In file included from [01m[K/home/user/usb_ws/src/orbslam3_ros2/CMakeModules/../../ORB-SLAM3-STEREO-FIXED/include/Frame.h:30[m[K,
+[1.290s]                  from [01m[K/home/user/usb_ws/src/orbslam3_ros2/CMakeModules/../../ORB-SLAM3-STEREO-FIXED/include/KeyFrame.h:28[m[K,
+[1.290s]                  from [01m[K/home/user/usb_ws/src/orbslam3_ros2/CMakeModules/../../ORB-SLAM3-STEREO-FIXED/include/MapPoint.h:23[m[K,
+[1.290s]                  from [01m[K/home/user/usb_ws/src/orbslam3_ros2/CMakeModules/../../ORB-SLAM3-STEREO-FIXED/include/FrameDrawer.h:24[m[K,
+[1.290s]                  from [01m[K/home/user/usb_ws/src/orbslam3_ros2/CMakeModules/../../ORB-SLAM3-STEREO-FIXED/include/Viewer.h:23[m[K,
+[1.290s]                  from [01m[K/home/user/usb_ws/src/orbslam3_ros2/CMakeModules/../../ORB-SLAM3-STEREO-FIXED/include/Tracking.h:26[m[K,
+[1.290s]                  from [01m[K/home/user/usb_ws/src/orbslam3_ros2/CMakeModules/../../ORB-SLAM3-STEREO-FIXED/include/System.h:31[m[K,
+[1.290s]                  from [01m[K/home/user/usb_ws/src/orbslam3_ros2/src/stereo-inertial/stereo-inertial-node.hpp:10[m[K,
+[1.290s]                  from [01m[K/home/user/usb_ws/src/orbslam3_ros2/src/stereo-inertial/stereo-inertial-node.cpp:1[m[K:
+[1.290s] [01m[K/home/user/usb_ws/src/orbslam3_ros2/CMakeModules/../../ORB-SLAM3-STEREO-FIXED/include/ImuTypes.h:29:10:[m[K [01;31m[Kfatal error: [m[Ksophus/se3.hpp: 没有那个文件或目录
+[1.290s]    29 | #include [01;31m[K<sophus/se3.hpp>[m[K
+[1.290s]       |          [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[1.290s] compilation terminated.
+[1.291s] In file included from [01m[K/home/user/usb_ws/src/orbslam3_ros2/CMakeModules/../../ORB-SLAM3-STEREO-FIXED/include/Frame.h:30[m[K,
+[1.291s]                  from [01m[K/home/user/usb_ws/src/orbslam3_ros2/CMakeModules/../../ORB-SLAM3-STEREO-FIXED/include/KeyFrame.h:28[m[K,
+[1.291s]                  from [01m[K/home/user/usb_ws/src/orbslam3_ros2/CMakeModules/../../ORB-SLAM3-STEREO-FIXED/include/MapPoint.h:23[m[K,
+[1.291s]                  from [01m[K/home/user/usb_ws/src/orbslam3_ros2/CMakeModules/../../ORB-SLAM3-STEREO-FIXED/include/FrameDrawer.h:24[m[K,
+[1.292s]                  from [01m[K/home/user/usb_ws/src/orbslam3_ros2/CMakeModules/../../ORB-SLAM3-STEREO-FIXED/include/Viewer.h:23[m[K,
+[1.292s]                  from [01m[K/home/user/usb_ws/src/orbslam3_ros2/CMakeModules/../../ORB-SLAM3-STEREO-FIXED/include/Tracking.h:26[m[K,
+[1.292s]                  from [01m[K/home/user/usb_ws/src/orbslam3_ros2/CMakeModules/../../ORB-SLAM3-STEREO-FIXED/include/System.h:31[m[K,
+[1.292s]                  from [01m[K/home/user/usb_ws/src/orbslam3_ros2/src/stereo-inertial/stereo-inertial-node.hpp:10[m[K,
+[1.292s]                  from [01m[K/home/user/usb_ws/src/orbslam3_ros2/src/stereo-inertial/stereo-inertial.cpp:7[m[K:
+[1.292s] [01m[K/home/user/usb_ws/src/orbslam3_ros2/CMakeModules/../../ORB-SLAM3-STEREO-FIXED/include/ImuTypes.h:29:10:[m[K [01;31m[Kfatal error: [m[Ksophus/se3.hpp: 没有那个文件或目录
+[1.292s]    29 | #include [01;31m[K<sophus/se3.hpp>[m[K
+[1.292s]       |          [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[1.292s] compilation terminated.
+[1.295s] gmake[2]: *** [CMakeFiles/stereo-inertial.dir/build.make:90：CMakeFiles/stereo-inertial.dir/src/stereo-inertial/stereo-inertial-node.cpp.o] 错误 1
+[1.295s] gmake[2]: *** 正在等待未完成的任务....
+[1.295s] gmake[2]: *** [CMakeFiles/stereo-inertial.dir/build.make:76：CMakeFiles/stereo-inertial.dir/src/stereo-inertial/stereo-inertial.cpp.o] 错误 1
+[1.296s] gmake[1]: *** [CMakeFiles/Makefile2:221：CMakeFiles/stereo-inertial.dir/all] 错误 2
+[1.296s] gmake: *** [Makefile:146：all] 错误 2
+[1.298s] Invoked command in '/home/user/usb_ws/build/orbslam3' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/user/usb_ws/build/orbslam3 -- -j16 -l16

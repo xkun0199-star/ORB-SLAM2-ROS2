@@ -1,0 +1,9 @@
+[0.006s] Invoking command in '/home/user/usb_ws/build/stereo_camera': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/user/usb_ws/build/stereo_camera -- -j16 -l16
+[0.018s] -- Configuring incomplete, errors occurred!
+[0.019s] [31mCMake Error at CMakeLists.txt:37:
+[0.019s]   Parse error.  Expected a command name, got unquoted argument with text
+[0.019s]   "----------------------------------------------------------------".
+[0.019s] 
+[0.019s] [0m
+[0.020s] gmake: *** [Makefile:267：cmake_check_build_system] 错误 1
+[0.023s] Invoked command in '/home/user/usb_ws/build/stereo_camera' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/user/usb_ws/build/stereo_camera -- -j16 -l16

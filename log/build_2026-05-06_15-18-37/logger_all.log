@@ -1,0 +1,179 @@
+[0.047s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'orbslam3', '--symlink-install']
+[0.048s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['orbslam3'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7d5642514740>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7d5642514650>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7d5642514650>>)
+[0.065s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.065s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.065s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.065s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.065s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.066s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.066s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/user/usb_ws'
+[0.066s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.066s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.066s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.066s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.066s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.066s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.066s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.066s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.066s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src/ORB-SLAM3-STEREO-FIXED) by extensions ['ignore', 'ignore_ament_install']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src/ORB-SLAM3-STEREO-FIXED) by extension 'ignore'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src/ORB-SLAM3-STEREO-FIXED) by extension 'ignore_ament_install'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src/ORB-SLAM3-STEREO-FIXED) by extensions ['colcon_pkg']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src/ORB-SLAM3-STEREO-FIXED) by extension 'colcon_pkg'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src/ORB-SLAM3-STEREO-FIXED) by extensions ['colcon_meta']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src/ORB-SLAM3-STEREO-FIXED) by extension 'colcon_meta'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src/ORB-SLAM3-STEREO-FIXED) by extensions ['ros']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src/ORB-SLAM3-STEREO-FIXED) by extension 'ros'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src/ORB-SLAM3-STEREO-FIXED) by extensions ['cmake', 'python']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src/ORB-SLAM3-STEREO-FIXED) by extension 'cmake'
+[0.341s] Level 1:colcon.colcon_core.package_identification:_identify(src/ORB-SLAM3-STEREO-FIXED) by extension 'python'
+[0.341s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ORB-SLAM3-STEREO-FIXED' with type 'cmake' and name 'ORB_SLAM3'
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(src/ahrs_imu_ros2) by extensions ['ignore', 'ignore_ament_install']
+[0.362s] Level 1:colcon.colcon_core.package_identification:_identify(src/ahrs_imu_ros2) by extension 'ignore'
+[0.362s] Level 1:colcon.colcon_core.package_identification:_identify(src/ahrs_imu_ros2) by extension 'ignore_ament_install'
+[0.363s] Level 1:colcon.colcon_core.package_identification:_identify(src/ahrs_imu_ros2) by extensions ['colcon_pkg']
+[0.363s] Level 1:colcon.colcon_core.package_identification:_identify(src/ahrs_imu_ros2) by extension 'colcon_pkg'
+[0.363s] Level 1:colcon.colcon_core.package_identification:_identify(src/ahrs_imu_ros2) by extensions ['colcon_meta']
+[0.363s] Level 1:colcon.colcon_core.package_identification:_identify(src/ahrs_imu_ros2) by extension 'colcon_meta'
+[0.363s] Level 1:colcon.colcon_core.package_identification:_identify(src/ahrs_imu_ros2) by extensions ['ros']
+[0.363s] Level 1:colcon.colcon_core.package_identification:_identify(src/ahrs_imu_ros2) by extension 'ros'
+[0.363s] Level 1:colcon.colcon_core.package_identification:_identify(src/ahrs_imu_ros2) by extensions ['cmake', 'python']
+[0.363s] Level 1:colcon.colcon_core.package_identification:_identify(src/ahrs_imu_ros2) by extension 'cmake'
+[0.363s] Level 1:colcon.colcon_core.package_identification:_identify(src/ahrs_imu_ros2) by extension 'python'
+[0.363s] Level 1:colcon.colcon_core.package_identification:_identify(src/ahrs_imu_ros2) by extensions ['python_setup_py']
+[0.363s] Level 1:colcon.colcon_core.package_identification:_identify(src/ahrs_imu_ros2) by extension 'python_setup_py'
+[0.363s] Level 1:colcon.colcon_core.package_identification:_identify(src/ahrs_imu_ros2/src) by extensions ['ignore', 'ignore_ament_install']
+[0.363s] Level 1:colcon.colcon_core.package_identification:_identify(src/ahrs_imu_ros2/src) by extension 'ignore'
+[0.363s] Level 1:colcon.colcon_core.package_identification:_identify(src/ahrs_imu_ros2/src) by extension 'ignore_ament_install'
+[0.363s] Level 1:colcon.colcon_core.package_identification:_identify(src/ahrs_imu_ros2/src) by extensions ['colcon_pkg']
+[0.363s] Level 1:colcon.colcon_core.package_identification:_identify(src/ahrs_imu_ros2/src) by extension 'colcon_pkg'
+[0.363s] Level 1:colcon.colcon_core.package_identification:_identify(src/ahrs_imu_ros2/src) by extensions ['colcon_meta']
+[0.363s] Level 1:colcon.colcon_core.package_identification:_identify(src/ahrs_imu_ros2/src) by extension 'colcon_meta'
+[0.363s] Level 1:colcon.colcon_core.package_identification:_identify(src/ahrs_imu_ros2/src) by extensions ['ros']
+[0.363s] Level 1:colcon.colcon_core.package_identification:_identify(src/ahrs_imu_ros2/src) by extension 'ros'
+[0.363s] Level 1:colcon.colcon_core.package_identification:_identify(src/ahrs_imu_ros2/src) by extensions ['cmake', 'python']
+[0.363s] Level 1:colcon.colcon_core.package_identification:_identify(src/ahrs_imu_ros2/src) by extension 'cmake'
+[0.363s] Level 1:colcon.colcon_core.package_identification:_identify(src/ahrs_imu_ros2/src) by extension 'python'
+[0.363s] Level 1:colcon.colcon_core.package_identification:_identify(src/ahrs_imu_ros2/src) by extensions ['python_setup_py']
+[0.363s] Level 1:colcon.colcon_core.package_identification:_identify(src/ahrs_imu_ros2/src) by extension 'python_setup_py'
+[0.363s] Level 1:colcon.colcon_core.package_identification:_identify(src/ahrs_imu_ros2/src/forsense_imu) by extensions ['ignore', 'ignore_ament_install']
+[0.363s] Level 1:colcon.colcon_core.package_identification:_identify(src/ahrs_imu_ros2/src/forsense_imu) by extension 'ignore'
+[0.363s] Level 1:colcon.colcon_core.package_identification:_identify(src/ahrs_imu_ros2/src/forsense_imu) by extension 'ignore_ament_install'
+[0.363s] Level 1:colcon.colcon_core.package_identification:_identify(src/ahrs_imu_ros2/src/forsense_imu) by extensions ['colcon_pkg']
+[0.363s] Level 1:colcon.colcon_core.package_identification:_identify(src/ahrs_imu_ros2/src/forsense_imu) by extension 'colcon_pkg'
+[0.363s] Level 1:colcon.colcon_core.package_identification:_identify(src/ahrs_imu_ros2/src/forsense_imu) by extensions ['colcon_meta']
+[0.363s] Level 1:colcon.colcon_core.package_identification:_identify(src/ahrs_imu_ros2/src/forsense_imu) by extension 'colcon_meta'
+[0.363s] Level 1:colcon.colcon_core.package_identification:_identify(src/ahrs_imu_ros2/src/forsense_imu) by extensions ['ros']
+[0.363s] Level 1:colcon.colcon_core.package_identification:_identify(src/ahrs_imu_ros2/src/forsense_imu) by extension 'ros'
+[0.365s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ahrs_imu_ros2/src/forsense_imu' with type 'ros.ament_cmake' and name 'imu_ros2'
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) by extensions ['ignore', 'ignore_ament_install']
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) by extension 'ignore'
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) ignored
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(src/cam_ws) by extensions ['ignore', 'ignore_ament_install']
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(src/cam_ws) by extension 'ignore'
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(src/cam_ws) by extension 'ignore_ament_install'
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(src/cam_ws) by extensions ['colcon_pkg']
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(src/cam_ws) by extension 'colcon_pkg'
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(src/cam_ws) by extensions ['colcon_meta']
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(src/cam_ws) by extension 'colcon_meta'
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(src/cam_ws) by extensions ['ros']
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(src/cam_ws) by extension 'ros'
+[0.366s] DEBUG:colcon.colcon_core.package_identification:Package 'src/cam_ws' with type 'ros.ament_cmake' and name 'stereo_camera'
+[0.366s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) by extensions ['ignore', 'ignore_ament_install']
+[0.366s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) by extension 'ignore'
+[0.366s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) ignored
+[0.366s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) by extensions ['ignore', 'ignore_ament_install']
+[0.366s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) by extension 'ignore'
+[0.366s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) ignored
+[0.366s] Level 1:colcon.colcon_core.package_identification:_identify(src/orbslam3_ros2) by extensions ['ignore', 'ignore_ament_install']
+[0.366s] Level 1:colcon.colcon_core.package_identification:_identify(src/orbslam3_ros2) by extension 'ignore'
+[0.366s] Level 1:colcon.colcon_core.package_identification:_identify(src/orbslam3_ros2) by extension 'ignore_ament_install'
+[0.366s] Level 1:colcon.colcon_core.package_identification:_identify(src/orbslam3_ros2) by extensions ['colcon_pkg']
+[0.366s] Level 1:colcon.colcon_core.package_identification:_identify(src/orbslam3_ros2) by extension 'colcon_pkg'
+[0.366s] Level 1:colcon.colcon_core.package_identification:_identify(src/orbslam3_ros2) by extensions ['colcon_meta']
+[0.366s] Level 1:colcon.colcon_core.package_identification:_identify(src/orbslam3_ros2) by extension 'colcon_meta'
+[0.366s] Level 1:colcon.colcon_core.package_identification:_identify(src/orbslam3_ros2) by extensions ['ros']
+[0.366s] Level 1:colcon.colcon_core.package_identification:_identify(src/orbslam3_ros2) by extension 'ros'
+[0.367s] DEBUG:colcon.colcon_core.package_identification:Package 'src/orbslam3_ros2' with type 'ros.ament_cmake' and name 'orbslam3'
+[0.367s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.367s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.367s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.367s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.367s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.376s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'ORB_SLAM3' in 'src/ORB-SLAM3-STEREO-FIXED'
+[0.376s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'imu_ros2' in 'src/ahrs_imu_ros2/src/forsense_imu'
+[0.376s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'stereo_camera' in 'src/cam_ws'
+[0.377s] Level 5:colcon.colcon_core.verb:set package 'orbslam3' build argument 'cmake_args' from command line to 'None'
+[0.377s] Level 5:colcon.colcon_core.verb:set package 'orbslam3' build argument 'cmake_target' from command line to 'None'
+[0.377s] Level 5:colcon.colcon_core.verb:set package 'orbslam3' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.377s] Level 5:colcon.colcon_core.verb:set package 'orbslam3' build argument 'cmake_clean_cache' from command line to 'False'
+[0.377s] Level 5:colcon.colcon_core.verb:set package 'orbslam3' build argument 'cmake_clean_first' from command line to 'False'
+[0.377s] Level 5:colcon.colcon_core.verb:set package 'orbslam3' build argument 'cmake_force_configure' from command line to 'False'
+[0.377s] Level 5:colcon.colcon_core.verb:set package 'orbslam3' build argument 'ament_cmake_args' from command line to 'None'
+[0.377s] Level 5:colcon.colcon_core.verb:set package 'orbslam3' build argument 'catkin_cmake_args' from command line to 'None'
+[0.377s] Level 5:colcon.colcon_core.verb:set package 'orbslam3' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.377s] DEBUG:colcon.colcon_core.verb:Building package 'orbslam3' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/user/usb_ws/build/orbslam3', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/user/usb_ws/install/orbslam3', 'merge_install': False, 'path': '/home/user/usb_ws/src/orbslam3_ros2', 'symlink_install': True, 'test_result_base': None}
+[0.377s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.378s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.378s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/user/usb_ws/src/orbslam3_ros2' with build type 'ament_cmake'
+[0.378s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/user/usb_ws/src/orbslam3_ros2'
+[0.379s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.379s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.384s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/usb_ws/build/orbslam3': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/user/usb_ws/build/orbslam3 -- -j16 -l16
+[15.071s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/usb_ws/build/orbslam3' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/user/usb_ws/build/orbslam3 -- -j16 -l16
+[15.072s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(orbslam3)
+[15.074s] Level 1:colcon.colcon_core.environment:checking '/home/user/usb_ws/install/orbslam3' for CMake module files
+[15.074s] Level 1:colcon.colcon_core.environment:checking '/home/user/usb_ws/install/orbslam3' for CMake config files
+[15.075s] Level 1:colcon.colcon_core.environment:checking '/home/user/usb_ws/install/orbslam3/bin'
+[15.075s] Level 1:colcon.colcon_core.environment:checking '/home/user/usb_ws/install/orbslam3/lib/pkgconfig/orbslam3.pc'
+[15.076s] Level 1:colcon.colcon_core.environment:checking '/home/user/usb_ws/install/orbslam3/lib/python3.12/site-packages'
+[15.077s] Level 1:colcon.colcon_core.environment:checking '/home/user/usb_ws/install/orbslam3/bin'
+[15.077s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/usb_ws/install/orbslam3/share/orbslam3/package.dsv'
+[15.078s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/usb_ws/install/orbslam3/share/orbslam3/package.sh'
+[15.078s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/usb_ws/install/orbslam3/share/orbslam3/package.bash'
+[15.079s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/usb_ws/install/orbslam3/share/orbslam3/package.zsh'
+[15.080s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/usb_ws/install/orbslam3/share/colcon-core/packages/orbslam3)
+[15.090s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[15.091s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[15.091s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '2'
+[15.091s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[15.100s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[15.100s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[15.100s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[15.114s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[15.114s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/user/usb_ws/install/local_setup.sh'
+[15.115s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/user/usb_ws/install/_local_setup_util_sh.py'
+[15.116s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/user/usb_ws/install/setup.sh'
+[15.117s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/user/usb_ws/install/local_setup.bash'
+[15.118s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/user/usb_ws/install/setup.bash'
+[15.119s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/user/usb_ws/install/local_setup.zsh'
+[15.120s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/user/usb_ws/install/setup.zsh'

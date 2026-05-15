@@ -1,0 +1,1 @@
+/home/user/usb_ws/build/imu_ros2/ament_cmake_core/imu_ros2Config.cmake

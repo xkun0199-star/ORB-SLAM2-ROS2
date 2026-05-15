@@ -1,0 +1,4 @@
+Invoking command in '/home/user/usb_ws/build/ORB_SLAM3': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/user/usb_ws/src/ORB-SLAM3-STEREO-FIXED -DCMAKE_INSTALL_PREFIX=/home/user/usb_ws/install/ORB_SLAM3
+Invoked command in '/home/user/usb_ws/build/ORB_SLAM3' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/user/usb_ws/src/ORB-SLAM3-STEREO-FIXED -DCMAKE_INSTALL_PREFIX=/home/user/usb_ws/install/ORB_SLAM3
+Invoking command in '/home/user/usb_ws/build/ORB_SLAM3': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/user/usb_ws/build/ORB_SLAM3 -- -j16 -l16
+Invoked command in '/home/user/usb_ws/build/ORB_SLAM3' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/user/usb_ws/build/ORB_SLAM3 -- -j16 -l16

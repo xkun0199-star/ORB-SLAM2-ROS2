@@ -1,0 +1,113 @@
+[0.000000] (-) TimerEvent: {}
+[0.000182] (stereo_camera) JobQueued: {'identifier': 'stereo_camera', 'dependencies': OrderedDict()}
+[0.000203] (stereo_camera) JobStarted: {'identifier': 'stereo_camera'}
+[0.005060] (stereo_camera) JobProgress: {'identifier': 'stereo_camera', 'progress': 'cmake'}
+[0.005331] (stereo_camera) JobProgress: {'identifier': 'stereo_camera', 'progress': 'build'}
+[0.005943] (stereo_camera) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/user/usb_ws/build/stereo_camera', '--', '-j16', '-l16'], 'cwd': '/home/user/usb_ws/build/stereo_camera', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'zh_CN:en', 'USER': 'user', 'LC_TIME': 'zh_CN.UTF-8', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/user', 'OLDPWD': '/home/user/usb_ws', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'zh_CN.UTF-8', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '2450', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus,guid=2bb17cde267e43605740ec4069f0134d', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/user/usb_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'user', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/app-gnome\\x2dsession\\x2dmanager.slice/gnome-session-manager@ubuntu.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'user', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/user:@/tmp/.ICE-unix/2450,unix/user:/tmp/.ICE-unix/2450', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'zh_CN.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/7db511c6_a5b7_4d67_bfc0_7618f4857203', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'zh_CN.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.9X7ZO3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.102', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/user/usb_ws/install/stereo_camera:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'zh_CN.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'zh_CN.UTF-8', 'LC_IDENTIFICATION': 'zh_CN.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/user/usb_ws/build/stereo_camera', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/1000/bus,guid=2bb17cde267e43605740ec4069f0134d', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'LC_NUMERIC': 'zh_CN.UTF-8', 'LC_PAPER': 'zh_CN.UTF-8', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/user/usb_ws/install/stereo_camera:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.036413] (stereo_camera) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/stereo_cam_node.dir/src/stereo_cam_node.cpp.o\x1b[0m\n'}
+[0.043740] (stereo_camera) StdoutLine: {'line': b'[ 75%] Built target stereo_camera_node\n'}
+[0.099980] (-) TimerEvent: {}
+[0.200314] (-) TimerEvent: {}
+[0.300694] (-) TimerEvent: {}
+[0.401074] (-) TimerEvent: {}
+[0.501456] (-) TimerEvent: {}
+[0.601833] (-) TimerEvent: {}
+[0.702243] (-) TimerEvent: {}
+[0.802638] (-) TimerEvent: {}
+[0.903046] (-) TimerEvent: {}
+[1.003448] (-) TimerEvent: {}
+[1.103849] (-) TimerEvent: {}
+[1.204193] (-) TimerEvent: {}
+[1.304608] (-) TimerEvent: {}
+[1.405007] (-) TimerEvent: {}
+[1.505408] (-) TimerEvent: {}
+[1.605829] (-) TimerEvent: {}
+[1.706189] (-) TimerEvent: {}
+[1.806577] (-) TimerEvent: {}
+[1.907002] (-) TimerEvent: {}
+[2.007444] (-) TimerEvent: {}
+[2.107857] (-) TimerEvent: {}
+[2.208319] (-) TimerEvent: {}
+[2.259142] (stereo_camera) StderrLine: {'line': b'\x1b[01m\x1b[K/home/user/usb_ws/src/cam_ws/src/stereo_cam_node.cpp:197:9:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kimage_transport\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[2.259440] (stereo_camera) StderrLine: {'line': b'  197 |         \x1b[01;31m\x1b[Kimage_transport\x1b[m\x1b[K::Publisher& pub,\n'}
+[2.259538] (stereo_camera) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.259611] (stereo_camera) StderrLine: {'line': b'\x1b[01m\x1b[K/home/user/usb_ws/src/cam_ws/src/stereo_cam_node.cpp:197:35:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected \xe2\x80\x98\x1b[01m\x1b[K,\x1b[m\x1b[K\xe2\x80\x99 or \xe2\x80\x98\x1b[01m\x1b[K...\x1b[m\x1b[K\xe2\x80\x99 before \xe2\x80\x98\x1b[01m\x1b[K&\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[2.259686] (stereo_camera) StderrLine: {'line': b'  197 |         image_transport::Publisher\x1b[01;31m\x1b[K&\x1b[m\x1b[K pub,\n'}
+[2.259756] (stereo_camera) StderrLine: {'line': b'      |                                   \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[2.262487] (stereo_camera) StderrLine: {'line': b'\x1b[01m\x1b[K/home/user/usb_ws/src/cam_ws/src/stereo_cam_node.cpp:\x1b[m\x1b[K In constructor \xe2\x80\x98\x1b[01m\x1b[KStereoCameraNode::\x1b[01;32m\x1b[KStereoCameraNode\x1b[m\x1b[K()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[2.262986] (stereo_camera) StderrLine: {'line': b'\x1b[01m\x1b[K/home/user/usb_ws/src/cam_ws/src/stereo_cam_node.cpp:41:38:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno matching function for call to \xe2\x80\x98\x1b[01m\x1b[KStereoCameraNode::create_publisher(StereoCameraNode*, const char [22])\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.263135] (stereo_camera) StderrLine: {'line': b'   41 |         pub_left_  = \x1b[01;31m\x1b[Kcreate_publisher(this, "camera/left/image_raw")\x1b[m\x1b[K;\n'}
+[2.263240] (stereo_camera) StderrLine: {'line': b'      |                      \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.263319] (stereo_camera) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28\x1b[m\x1b[K,\n'}
+[2.263392] (stereo_camera) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/executors.hpp:22\x1b[m\x1b[K,\n'}
+[2.263461] (stereo_camera) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:172\x1b[m\x1b[K,\n'}
+[2.263532] (stereo_camera) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/usb_ws/src/cam_ws/src/stereo_cam_node.cpp:1\x1b[m\x1b[K:\n'}
+[2.263598] (stereo_camera) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:197:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class MessageT, class AllocatorT, class PublisherT> std::shared_ptr<PublisherT> rclcpp::Node::\x1b[01;32m\x1b[Kcreate_publisher\x1b[m\x1b[K(const std::string&, const rclcpp::QoS&, const rclcpp::PublisherOptionsWithAllocator<AllocatorT>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.263674] (stereo_camera) StderrLine: {'line': b'  197 |   \x1b[01;36m\x1b[Kcreate_publisher\x1b[m\x1b[K(\n'}
+[2.263756] (stereo_camera) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.263829] (stereo_camera) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:197:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[2.263899] (stereo_camera) StderrLine: {'line': b'\x1b[01m\x1b[K/home/user/usb_ws/src/cam_ws/src/stereo_cam_node.cpp:41:38:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  couldn\xe2\x80\x99t deduce template parameter \xe2\x80\x98\x1b[01m\x1b[KMessageT\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.263977] (stereo_camera) StderrLine: {'line': b'   41 |         pub_left_  = \x1b[01;36m\x1b[Kcreate_publisher(this, "camera/left/image_raw")\x1b[m\x1b[K;\n'}
+[2.264046] (stereo_camera) StderrLine: {'line': b'      |                      \x1b[01;36m\x1b[K~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.264117] (stereo_camera) StderrLine: {'line': b'\x1b[01m\x1b[K/home/user/usb_ws/src/cam_ws/src/stereo_cam_node.cpp:42:38:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno matching function for call to \xe2\x80\x98\x1b[01m\x1b[KStereoCameraNode::create_publisher(StereoCameraNode*, const char [23])\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.264187] (stereo_camera) StderrLine: {'line': b'   42 |         pub_right_ = \x1b[01;31m\x1b[Kcreate_publisher(this, "camera/right/image_raw")\x1b[m\x1b[K;\n'}
+[2.264256] (stereo_camera) StderrLine: {'line': b'      |                      \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.264326] (stereo_camera) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:197:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class MessageT, class AllocatorT, class PublisherT> std::shared_ptr<PublisherT> rclcpp::Node::\x1b[01;32m\x1b[Kcreate_publisher\x1b[m\x1b[K(const std::string&, const rclcpp::QoS&, const rclcpp::PublisherOptionsWithAllocator<AllocatorT>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.264404] (stereo_camera) StderrLine: {'line': b'  197 |   \x1b[01;36m\x1b[Kcreate_publisher\x1b[m\x1b[K(\n'}
+[2.264469] (stereo_camera) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.264534] (stereo_camera) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:197:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[2.264615] (stereo_camera) StderrLine: {'line': b'\x1b[01m\x1b[K/home/user/usb_ws/src/cam_ws/src/stereo_cam_node.cpp:42:38:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  couldn\xe2\x80\x99t deduce template parameter \xe2\x80\x98\x1b[01m\x1b[KMessageT\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.264682] (stereo_camera) StderrLine: {'line': b'   42 |         pub_right_ = \x1b[01;36m\x1b[Kcreate_publisher(this, "camera/right/image_raw")\x1b[m\x1b[K;\n'}
+[2.264748] (stereo_camera) StderrLine: {'line': b'      |                      \x1b[01;36m\x1b[K~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.269215] (stereo_camera) StderrLine: {'line': b'\x1b[01m\x1b[K/home/user/usb_ws/src/cam_ws/src/stereo_cam_node.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid StereoCameraNode::\x1b[01;32m\x1b[Kcapture_loop\x1b[m\x1b[K()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[2.269403] (stereo_camera) StderrLine: {'line': b'\x1b[01m\x1b[K/home/user/usb_ws/src/cam_ws/src/stereo_cam_node.cpp:174:20:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno matching function for call to \xe2\x80\x98\x1b[01m\x1b[KStereoCameraNode::publish(rclcpp::Publisher<sensor_msgs::msg::Image_<std::allocator<void> > >::SharedPtr&, cv::Mat&, builtin_interfaces::msg::Time&, const char [12])\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.269499] (stereo_camera) StderrLine: {'line': b'  174 |             \x1b[01;31m\x1b[Kpublish(pub_left_,  left,  stamp, "camera_left")\x1b[m\x1b[K;\n'}
+[2.269572] (stereo_camera) StderrLine: {'line': b'      |             \x1b[01;31m\x1b[K~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.269643] (stereo_camera) StderrLine: {'line': b'\x1b[01m\x1b[K/home/user/usb_ws/src/cam_ws/src/stereo_cam_node.cpp:196:10:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Kvoid StereoCameraNode::\x1b[01;32m\x1b[Kpublish\x1b[m\x1b[K(int)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.269711] (stereo_camera) StderrLine: {'line': b'  196 |     void \x1b[01;36m\x1b[Kpublish\x1b[m\x1b[K(\n'}
+[2.269779] (stereo_camera) StderrLine: {'line': b'      |          \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[2.269846] (stereo_camera) StderrLine: {'line': b'\x1b[01m\x1b[K/home/user/usb_ws/src/cam_ws/src/stereo_cam_node.cpp:196:10:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  candidate expects 1 argument, 4 provided\n'}
+[2.269912] (stereo_camera) StderrLine: {'line': b'\x1b[01m\x1b[K/home/user/usb_ws/src/cam_ws/src/stereo_cam_node.cpp:175:20:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno matching function for call to \xe2\x80\x98\x1b[01m\x1b[KStereoCameraNode::publish(rclcpp::Publisher<sensor_msgs::msg::Image_<std::allocator<void> > >::SharedPtr&, cv::Mat&, builtin_interfaces::msg::Time&, const char [13])\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.269990] (stereo_camera) StderrLine: {'line': b'  175 |             \x1b[01;31m\x1b[Kpublish(pub_right_, right, stamp, "camera_right")\x1b[m\x1b[K;\n'}
+[2.270055] (stereo_camera) StderrLine: {'line': b'      |             \x1b[01;31m\x1b[K~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.270118] (stereo_camera) StderrLine: {'line': b'\x1b[01m\x1b[K/home/user/usb_ws/src/cam_ws/src/stereo_cam_node.cpp:196:10:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Kvoid StereoCameraNode::\x1b[01;32m\x1b[Kpublish\x1b[m\x1b[K(int)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.270181] (stereo_camera) StderrLine: {'line': b'  196 |     void \x1b[01;36m\x1b[Kpublish\x1b[m\x1b[K(\n'}
+[2.270245] (stereo_camera) StderrLine: {'line': b'      |          \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[2.270310] (stereo_camera) StderrLine: {'line': b'\x1b[01m\x1b[K/home/user/usb_ws/src/cam_ws/src/stereo_cam_node.cpp:196:10:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  candidate expects 1 argument, 4 provided\n'}
+[2.280432] (stereo_camera) StderrLine: {'line': b'\x1b[01m\x1b[K/home/user/usb_ws/src/cam_ws/src/stereo_cam_node.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid StereoCameraNode::\x1b[01;32m\x1b[Kpublish\x1b[m\x1b[K(int)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[2.280677] (stereo_camera) StderrLine: {'line': b'\x1b[01m\x1b[K/home/user/usb_ws/src/cam_ws/src/stereo_cam_node.cpp:203:24:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kstamp\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Kstrcmp\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[2.280767] (stereo_camera) StderrLine: {'line': b'  203 |         hdr.stamp    = \x1b[01;31m\x1b[Kstamp\x1b[m\x1b[K;\n'}
+[2.280847] (stereo_camera) StderrLine: {'line': b'      |                        \x1b[01;31m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[2.280931] (stereo_camera) StderrLine: {'line': b'      |                        \x1b[32m\x1b[Kstrcmp\x1b[m\x1b[K\n'}
+[2.291298] (stereo_camera) StderrLine: {'line': b'\x1b[01m\x1b[K/home/user/usb_ws/src/cam_ws/src/stereo_cam_node.cpp:204:24:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kframe_id\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[2.291513] (stereo_camera) StderrLine: {'line': b'  204 |         hdr.frame_id = \x1b[01;31m\x1b[Kframe_id\x1b[m\x1b[K;\n'}
+[2.291601] (stereo_camera) StderrLine: {'line': b'      |                        \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[2.299515] (stereo_camera) StderrLine: {'line': b'\x1b[01m\x1b[K/home/user/usb_ws/src/cam_ws/src/stereo_cam_node.cpp:206:80:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kimg\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[2.299748] (stereo_camera) StderrLine: {'line': b'  206 |         auto msg = cv_bridge::CvImage(hdr, sensor_msgs::image_encodings::BGR8, \x1b[01;31m\x1b[Kimg\x1b[m\x1b[K)\n'}
+[2.299862] (stereo_camera) StderrLine: {'line': b'      |                                                                                \x1b[01;31m\x1b[K^~~\x1b[m\x1b[K\n'}
+[2.307605] (stereo_camera) StderrLine: {'line': b'\x1b[01m\x1b[K/home/user/usb_ws/src/cam_ws/src/stereo_cam_node.cpp:208:9:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kpub\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[2.307798] (stereo_camera) StderrLine: {'line': b'  208 |         \x1b[01;31m\x1b[Kpub\x1b[m\x1b[K.publish(*msg);\n'}
+[2.307887] (stereo_camera) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K^~~\x1b[m\x1b[K\n'}
+[2.307981] (stereo_camera) StderrLine: {'line': b'\x1b[01m\x1b[K/home/user/usb_ws/src/cam_ws/src/stereo_cam_node.cpp:197:26:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KPublisher\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[2.308078] (stereo_camera) StderrLine: {'line': b'  197 |         \x1b[01;35m\x1b[Kimage_transport::Publisher\x1b[m\x1b[K& pub,\n'}
+[2.308150] (stereo_camera) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~^~~~~~~~~\x1b[m\x1b[K\n'}
+[2.308365] (-) TimerEvent: {}
+[2.408712] (-) TimerEvent: {}
+[2.509049] (-) TimerEvent: {}
+[2.609375] (-) TimerEvent: {}
+[2.709748] (-) TimerEvent: {}
+[2.810184] (-) TimerEvent: {}
+[2.910518] (-) TimerEvent: {}
+[3.010847] (-) TimerEvent: {}
+[3.111212] (-) TimerEvent: {}
+[3.211562] (-) TimerEvent: {}
+[3.311958] (-) TimerEvent: {}
+[3.412298] (-) TimerEvent: {}
+[3.512628] (-) TimerEvent: {}
+[3.613003] (-) TimerEvent: {}
+[3.621028] (stereo_camera) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/stereo_cam_node.dir/build.make:76\xef\xbc\x9aCMakeFiles/stereo_cam_node.dir/src/stereo_cam_node.cpp.o] \xe9\x94\x99\xe8\xaf\xaf 1\n'}
+[3.621585] (stereo_camera) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:165\xef\xbc\x9aCMakeFiles/stereo_cam_node.dir/all] \xe9\x94\x99\xe8\xaf\xaf 2\n'}
+[3.621794] (stereo_camera) StderrLine: {'line': b'gmake: *** [Makefile:146\xef\xbc\x9aall] \xe9\x94\x99\xe8\xaf\xaf 2\n'}
+[3.623896] (stereo_camera) CommandEnded: {'returncode': 2}
+[3.637809] (stereo_camera) JobEnded: {'identifier': 'stereo_camera', 'rc': 2}
+[3.648545] (-) EventReactorShutdown: {}

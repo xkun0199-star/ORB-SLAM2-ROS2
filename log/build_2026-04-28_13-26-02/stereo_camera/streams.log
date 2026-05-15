@@ -1,0 +1,28 @@
+[0.007s] Invoking command in '/home/user/usb_ws/build/stereo_camera': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/user/usb_ws/build/stereo_camera -- -j16 -l16
+[0.044s] [ 50%] [32mBuilding CXX object CMakeFiles/stereo_camera_node.dir/src/stereo_camera_node.cpp.o[0m
+[6.677s] [100%] [32m[1mLinking CXX executable stereo_camera_node[0m
+[7.142s] [100%] Built target stereo_camera_node
+[7.150s] Invoked command in '/home/user/usb_ws/build/stereo_camera' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/user/usb_ws/build/stereo_camera -- -j16 -l16
+[7.157s] Invoking command in '/home/user/usb_ws/build/stereo_camera': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/user/usb_ws/build/stereo_camera
+[7.161s] -- Install configuration: ""
+[7.161s] -- Execute custom install script
+[7.161s] -- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/lib/stereo_camera/stereo_camera_node
+[7.162s] -- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/launch/stereo_camera.launch
+[7.162s] -- Symlinking: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/config/fastdds.xml
+[7.166s] -- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/config/stereo_camera.rviz
+[7.166s] -- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/ament_index/resource_index/package_run_dependencies/stereo_camera
+[7.166s] -- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/ament_index/resource_index/parent_prefix_path/stereo_camera
+[7.166s] -- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/environment/ament_prefix_path.sh
+[7.167s] -- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/environment/ament_prefix_path.dsv
+[7.167s] -- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/environment/path.sh
+[7.167s] -- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/environment/path.dsv
+[7.167s] -- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/local_setup.bash
+[7.167s] -- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/local_setup.sh
+[7.167s] -- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/local_setup.zsh
+[7.167s] -- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/local_setup.dsv
+[7.167s] -- Symlinking: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/package.dsv
+[7.172s] -- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/ament_index/resource_index/packages/stereo_camera
+[7.172s] -- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/cmake/stereo_cameraConfig.cmake
+[7.172s] -- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/cmake/stereo_cameraConfig-version.cmake
+[7.172s] -- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/package.xml
+[7.173s] Invoked command in '/home/user/usb_ws/build/stereo_camera' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/user/usb_ws/build/stereo_camera

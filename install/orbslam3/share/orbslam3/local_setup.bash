@@ -1,0 +1,1 @@
+/home/user/usb_ws/build/orbslam3/ament_cmake_environment_hooks/local_setup.bash

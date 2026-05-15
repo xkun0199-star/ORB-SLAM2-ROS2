@@ -1,0 +1,132 @@
+[0.000000] (-) TimerEvent: {}
+[0.000155] (stereo_camera) JobQueued: {'identifier': 'stereo_camera', 'dependencies': OrderedDict()}
+[0.000423] (stereo_camera) JobStarted: {'identifier': 'stereo_camera'}
+[0.005082] (stereo_camera) JobProgress: {'identifier': 'stereo_camera', 'progress': 'cmake'}
+[0.006059] (stereo_camera) JobProgress: {'identifier': 'stereo_camera', 'progress': 'build'}
+[0.006086] (stereo_camera) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/user/usb_ws/build/stereo_camera', '--', '-j16', '-l16'], 'cwd': '/home/user/usb_ws/build/stereo_camera', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'HTTPS_PROXY': 'http://127.0.0.1:7897/', 'no_proxy': 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1', 'LANGUAGE': 'zh_CN:en', 'USER': 'user', 'LC_TIME': 'zh_CN.UTF-8', 'all_proxy': 'socks://127.0.0.1:7897/', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/user', 'DESKTOP_SESSION': 'ubuntu', 'NO_PROXY': 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'zh_CN.UTF-8', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '2450', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus,guid=2bb17cde267e43605740ec4069f0134d', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'https_proxy': 'http://127.0.0.1:7897/', 'COLCON_PREFIX_PATH': '/home/user/usb_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'user', 'ALL_PROXY': 'socks://127.0.0.1:7897/', 'http_proxy': 'http://127.0.0.1:7897/', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/app-gnome\\x2dsession\\x2dmanager.slice/gnome-session-manager@ubuntu.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'user', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/user:@/tmp/.ICE-unix/2450,unix/user:/tmp/.ICE-unix/2450', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'zh_CN.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/a55f2efa_e580_449f_8d99_9e3eb011c0b4', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'zh_CN.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.9X7ZO3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.501', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/user/usb_ws/install/stereo_camera:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'zh_CN.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'zh_CN.UTF-8', 'LC_IDENTIFICATION': 'zh_CN.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/user/usb_ws/build/stereo_camera', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/1000/bus,guid=2bb17cde267e43605740ec4069f0134d', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'HTTP_PROXY': 'http://127.0.0.1:7897/', 'LC_NUMERIC': 'zh_CN.UTF-8', 'LC_PAPER': 'zh_CN.UTF-8', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/user/usb_ws/install/stereo_camera:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.042258] (stereo_camera) StdoutLine: {'line': b'[ 50%] Built target stereo_camera_node\n'}
+[0.045203] (stereo_camera) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/stereo_cam_node.dir/src/stereo_cam_node.cpp.o\x1b[0m\n'}
+[0.099945] (-) TimerEvent: {}
+[0.200200] (-) TimerEvent: {}
+[0.300453] (-) TimerEvent: {}
+[0.400699] (-) TimerEvent: {}
+[0.501097] (-) TimerEvent: {}
+[0.601475] (-) TimerEvent: {}
+[0.701888] (-) TimerEvent: {}
+[0.802303] (-) TimerEvent: {}
+[0.902555] (-) TimerEvent: {}
+[1.002877] (-) TimerEvent: {}
+[1.103311] (-) TimerEvent: {}
+[1.203723] (-) TimerEvent: {}
+[1.304137] (-) TimerEvent: {}
+[1.404567] (-) TimerEvent: {}
+[1.504889] (-) TimerEvent: {}
+[1.605300] (-) TimerEvent: {}
+[1.705713] (-) TimerEvent: {}
+[1.806131] (-) TimerEvent: {}
+[1.906458] (-) TimerEvent: {}
+[2.006705] (-) TimerEvent: {}
+[2.107018] (-) TimerEvent: {}
+[2.207434] (-) TimerEvent: {}
+[2.307690] (-) TimerEvent: {}
+[2.408038] (-) TimerEvent: {}
+[2.508294] (-) TimerEvent: {}
+[2.608620] (-) TimerEvent: {}
+[2.709003] (-) TimerEvent: {}
+[2.809424] (-) TimerEvent: {}
+[2.909756] (-) TimerEvent: {}
+[3.010060] (-) TimerEvent: {}
+[3.110484] (-) TimerEvent: {}
+[3.210904] (-) TimerEvent: {}
+[3.311272] (-) TimerEvent: {}
+[3.411685] (-) TimerEvent: {}
+[3.512020] (-) TimerEvent: {}
+[3.612280] (-) TimerEvent: {}
+[3.712695] (-) TimerEvent: {}
+[3.813119] (-) TimerEvent: {}
+[3.913548] (-) TimerEvent: {}
+[4.013896] (-) TimerEvent: {}
+[4.114361] (-) TimerEvent: {}
+[4.214785] (-) TimerEvent: {}
+[4.315035] (-) TimerEvent: {}
+[4.415469] (-) TimerEvent: {}
+[4.515913] (-) TimerEvent: {}
+[4.616347] (-) TimerEvent: {}
+[4.716682] (-) TimerEvent: {}
+[4.817181] (-) TimerEvent: {}
+[4.917506] (-) TimerEvent: {}
+[5.017953] (-) TimerEvent: {}
+[5.118419] (-) TimerEvent: {}
+[5.218666] (-) TimerEvent: {}
+[5.319029] (-) TimerEvent: {}
+[5.419365] (-) TimerEvent: {}
+[5.519603] (-) TimerEvent: {}
+[5.619921] (-) TimerEvent: {}
+[5.720288] (-) TimerEvent: {}
+[5.820537] (-) TimerEvent: {}
+[5.920873] (-) TimerEvent: {}
+[6.021219] (-) TimerEvent: {}
+[6.121552] (-) TimerEvent: {}
+[6.221953] (-) TimerEvent: {}
+[6.322205] (-) TimerEvent: {}
+[6.422440] (-) TimerEvent: {}
+[6.522865] (-) TimerEvent: {}
+[6.623292] (-) TimerEvent: {}
+[6.723740] (-) TimerEvent: {}
+[6.824247] (-) TimerEvent: {}
+[6.924493] (-) TimerEvent: {}
+[7.024770] (-) TimerEvent: {}
+[7.125216] (-) TimerEvent: {}
+[7.225570] (-) TimerEvent: {}
+[7.326002] (-) TimerEvent: {}
+[7.426412] (-) TimerEvent: {}
+[7.526757] (-) TimerEvent: {}
+[7.627105] (-) TimerEvent: {}
+[7.727377] (-) TimerEvent: {}
+[7.827667] (-) TimerEvent: {}
+[7.927963] (-) TimerEvent: {}
+[8.028323] (-) TimerEvent: {}
+[8.128817] (-) TimerEvent: {}
+[8.229273] (-) TimerEvent: {}
+[8.329530] (-) TimerEvent: {}
+[8.430007] (-) TimerEvent: {}
+[8.530241] (-) TimerEvent: {}
+[8.630494] (-) TimerEvent: {}
+[8.730830] (-) TimerEvent: {}
+[8.771498] (stereo_camera) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable stereo_cam_node\x1b[0m\n'}
+[8.830997] (-) TimerEvent: {}
+[8.931288] (-) TimerEvent: {}
+[9.031587] (-) TimerEvent: {}
+[9.131925] (-) TimerEvent: {}
+[9.232291] (-) TimerEvent: {}
+[9.249091] (stereo_camera) StdoutLine: {'line': b'[100%] Built target stereo_cam_node\n'}
+[9.256704] (stereo_camera) CommandEnded: {'returncode': 0}
+[9.256987] (stereo_camera) JobProgress: {'identifier': 'stereo_camera', 'progress': 'install'}
+[9.262962] (stereo_camera) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/user/usb_ws/build/stereo_camera'], 'cwd': '/home/user/usb_ws/build/stereo_camera', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'HTTPS_PROXY': 'http://127.0.0.1:7897/', 'no_proxy': 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1', 'LANGUAGE': 'zh_CN:en', 'USER': 'user', 'LC_TIME': 'zh_CN.UTF-8', 'all_proxy': 'socks://127.0.0.1:7897/', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/user', 'DESKTOP_SESSION': 'ubuntu', 'NO_PROXY': 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'zh_CN.UTF-8', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '2450', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus,guid=2bb17cde267e43605740ec4069f0134d', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'https_proxy': 'http://127.0.0.1:7897/', 'COLCON_PREFIX_PATH': '/home/user/usb_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'user', 'ALL_PROXY': 'socks://127.0.0.1:7897/', 'http_proxy': 'http://127.0.0.1:7897/', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/app-gnome\\x2dsession\\x2dmanager.slice/gnome-session-manager@ubuntu.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'user', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/user:@/tmp/.ICE-unix/2450,unix/user:/tmp/.ICE-unix/2450', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'zh_CN.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/a55f2efa_e580_449f_8d99_9e3eb011c0b4', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'zh_CN.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.9X7ZO3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.501', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/user/usb_ws/install/stereo_camera:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'zh_CN.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'zh_CN.UTF-8', 'LC_IDENTIFICATION': 'zh_CN.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/user/usb_ws/build/stereo_camera', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/1000/bus,guid=2bb17cde267e43605740ec4069f0134d', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'HTTP_PROXY': 'http://127.0.0.1:7897/', 'LC_NUMERIC': 'zh_CN.UTF-8', 'LC_PAPER': 'zh_CN.UTF-8', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/user/usb_ws/install/stereo_camera:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[9.268089] (stereo_camera) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[9.268425] (stereo_camera) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[9.268525] (stereo_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/lib/stereo_camera/stereo_camera_node\n'}
+[9.268579] (stereo_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/lib/stereo_camera/stereo_cam_node\n'}
+[9.268747] (stereo_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/launch/stereo_cam.launch\n'}
+[9.268788] (stereo_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/launch/stereo_camera.launch\n'}
+[9.268938] (stereo_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/config/fastdds.xml\n'}
+[9.268985] (stereo_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/config/stereo_cam.rviz\n'}
+[9.269025] (stereo_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/config/stereo_camera.rviz\n'}
+[9.269111] (stereo_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/ament_index/resource_index/package_run_dependencies/stereo_camera\n'}
+[9.269265] (stereo_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/ament_index/resource_index/parent_prefix_path/stereo_camera\n'}
+[9.269305] (stereo_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/environment/ament_prefix_path.sh\n'}
+[9.269351] (stereo_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/environment/ament_prefix_path.dsv\n'}
+[9.269395] (stereo_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/environment/path.sh\n'}
+[9.269444] (stereo_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/environment/path.dsv\n'}
+[9.269506] (stereo_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/local_setup.bash\n'}
+[9.269570] (stereo_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/local_setup.sh\n'}
+[9.269634] (stereo_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/local_setup.zsh\n'}
+[9.269699] (stereo_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/local_setup.dsv\n'}
+[9.269749] (stereo_camera) StdoutLine: {'line': b'-- Symlinking: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/package.dsv\n'}
+[9.274853] (stereo_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/ament_index/resource_index/packages/stereo_camera\n'}
+[9.274944] (stereo_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/cmake/stereo_cameraConfig.cmake\n'}
+[9.274985] (stereo_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/cmake/stereo_cameraConfig-version.cmake\n'}
+[9.275021] (stereo_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/user/usb_ws/install/stereo_camera/share/stereo_camera/package.xml\n'}
+[9.276209] (stereo_camera) CommandEnded: {'returncode': 0}
+[9.284528] (stereo_camera) JobEnded: {'identifier': 'stereo_camera', 'rc': 0}
+[9.285030] (-) EventReactorShutdown: {}

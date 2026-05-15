@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<profiles xmlns="http://www.eprosima.com/XMLSchemas/fastRTPS_Profiles">
+
+    <transport_descriptors>
+        <!-- 共享内存传输：同机器跨进程走 SHM，不走 UDP，减少内存拷贝 -->
+        <transport_descriptor>
+            <transport_id>SHM_TRANSPORT</transport_id>
+            <type>SHM</type>
+            <!-- 段大小：双目各 1280x800x3≈3MB，留足余量设为 64MB -->
+            <segment_size>67108864</segment_size>
+        </transport_descriptor>
+    </transport_descriptors>
+
+    <participant profile_name="default_participant" is_default_profile="true">
+        <rtps>
+            <userTransports>
+                <transport_id>SHM_TRANSPORT</transport_id>
+            </userTransports>
+            <!-- 保留内置 UDP 用于跨机器发现，SHM 优先用于本机通信 -->
+            <useBuiltinTransports>true</useBuiltinTransports>
+        </rtps>
+    </participant>
+
+    <!-- 同步发布模式：禁止 Fast-DDS 异步批量发送，帧到立即发出 -->
+    <publisher profile_name="default_publisher" is_default_profile="true">
+        <qos>
+            <publishMode>
+                <kind>SYNCHRONOUS</kind>
+            </publishMode>
+        </qos>
+    </publisher>
+
+</profiles>

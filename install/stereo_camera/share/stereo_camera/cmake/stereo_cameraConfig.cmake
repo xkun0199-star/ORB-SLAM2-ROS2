@@ -1,0 +1,1 @@
+/home/user/usb_ws/build/stereo_camera/ament_cmake_core/stereo_cameraConfig.cmake
